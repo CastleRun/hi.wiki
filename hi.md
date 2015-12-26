@@ -10,8 +10,8 @@
 * **Main Developer**:CastleRun
 * **First release**:0.0 Alpha
 December 7, 2015
-* **Latest Release**:0.0 Alpha
-December 7, 2015
+* **Latest Release**:0.4 Alpha
+December 26, 2015
 * **Languages**:N/A
 * **Website**:N/A
 ## Setup
@@ -27,7 +27,10 @@ December 7, 2015
 4. Create another `script` element a with what you want to do with your canvas.  Put it last in your `body` tag.
 ```html
 <script>
-var ctx=load("3d");
-ctx.line(0,0,1,12,12,12);
-</script>
+      var c=document.getElementById("3d");
+      var ctx=c.getContext("2d");
+      line(ctx,1,1,1,-1,1,1);
+      line(ctx,1,1,2,-1,1,2);
+    </script>
 ```
+5. Load the page and you're done!
